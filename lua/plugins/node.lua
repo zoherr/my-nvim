@@ -184,7 +184,7 @@ return {
           gemini = function()
             return require("codecompanion.adapters").extend("gemini", {
               env = {
-                api_key = os.getenv("AIzaSyCdymN952dzWY-nHuSI_pGi-8QsrKSxSsU"),
+                api_key = os.getenv(""),
               },
               model = "gemini-2.5-flash",
             })
